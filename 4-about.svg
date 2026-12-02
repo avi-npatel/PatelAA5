@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1998" viewBox="0 0 390 1998">
+<rect width="390" height="1998" fill="#F7F1E5"/>
+<rect x="0.0" y="0.0" width="390.0" height="1997.6" rx="0.0" fill="#F7F1E5"/>
+<rect x="0.0" y="0.0" width="390.0" height="118.0" rx="0.0" fill="#A3131F"/>
+<g id="Window Seat to index.html">
+<rect x="93.8" y="14.0" width="202.5" height="44.0" rx="0.0" fill="#ffffff" fill-opacity="0"/>
+<rect x="93.8" y="18.0" width="36.0" height="36.0" rx="8.0" fill="#FFFBF3"/>
+<clipPath id="4-about-clip1"><rect x="95.8" y="20.0" width="32.0" height="32.0" rx="6.0"/></clipPath><g clip-path="url(#4-about-clip1)"><g transform="translate(95.77 20.00) scale(1.0000)"><rect width="32" height="32" rx="6" fill="#A3131F"/><rect x="9" y="5" width="14" height="22" rx="7" fill="#F7F1E5"/><path d="M11 19 h10 v1 a5 5 0 0 1 -10 0 Z" fill="#17433B"/></g></g>
+<text x="139.8" y="43.2" font-family="Fraunces" font-size="24" font-weight="700" fill="#FFFBF3">Window Seat</text>
+</g>
+<g id="Home to index.html">
+<rect x="20.0" y="66.0" width="62.8" height="44.0" rx="0.0" fill="#ffffff" fill-opacity="0"/>
+<text x="28.0" y="91.5" font-family="Karla" font-size="17" font-weight="700" fill="#FFFBF3">Home</text>
+</g>
+<g id="Norway to norway.html">
+<rect x="106.8" y="66.0" width="75.9" height="44.0" rx="0.0" fill="#ffffff" fill-opacity="0"/>
+<text x="114.8" y="91.5" font-family="Karla" font-size="17" font-weight="700" fill="#FFFBF3">Norway</text>
+</g>
+<g id="London to london.html">
+<rect x="206.7" y="66.0" width="75.3" height="44.0" rx="0.0" fill="#ffffff" fill-opacity="0"/>
+<text x="214.7" y="91.5" font-family="Karla" font-size="17" font-weight="700" fill="#FFFBF3">London</text>
+</g>
+<g id="About to about.html">
+<rect x="305.9" y="66.0" width="64.1" height="44.0" rx="0.0" fill="#ffffff" fill-opacity="0"/>
+<line x1="305.9" y1="108.5" x2="370.0" y2="108.5" stroke="#F2B441" stroke-width="3"/>
+<text x="313.9" y="91.5" font-family="Karla" font-size="17" font-weight="700" fill="#FFFBF3">About</text>
+</g>
+<text x="20.0" y="189.5" font-family="Fraunces" font-size="44" font-weight="700" fill="#221B18">Why I travel</text>
+<text x="20.0" y="229.9" font-family="Karla" font-size="19" font-weight="400" fill="#5A4E47">I'm Avi Patel, a computer science and</text>
+<text x="20.0" y="260.3" font-family="Karla" font-size="19" font-weight="400" fill="#5A4E47">statistics student at UNC-Chapel Hill.</text>
+<text x="20.0" y="290.6" font-family="Karla" font-size="19" font-weight="400" fill="#5A4E47">Travel is my favorite hobby.</text>
+<line x1="20.0" y1="316.8" x2="179.0" y2="316.8" stroke="#221B18" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20.0" y="340.9" font-family="Karla" font-size="14" font-weight="700" fill="#5A4E47">Countries</text>
+<text x="20.0" y="370.3" font-family="Fraunces" font-size="20" font-weight="600" fill="#221B18">30+</text>
+<line x1="211.0" y1="316.8" x2="370.0" y2="316.8" stroke="#221B18" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="211.0" y="340.9" font-family="Karla" font-size="14" font-weight="700" fill="#5A4E47">Continents</text>
+<text x="211.0" y="370.3" font-family="Fraunces" font-size="20" font-weight="600" fill="#221B18">5 of 7</text>
+<line x1="20.0" y1="397.2" x2="370.0" y2="397.2" stroke="#221B18" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20.0" y="421.3" font-family="Karla" font-size="14" font-weight="700" fill="#5A4E47">Home base</text>
+<text x="20.0" y="450.6" font-family="Fraunces" font-size="20" font-weight="600" fill="#221B18">North Carolina</text>
+<text x="20.0" y="541.8" font-family="Fraunces" font-size="28" font-weight="600" fill="#221B18">What I look for</text>
+<rect x="20.0" y="564.7" width="350.0" height="154.9" rx="0.0" fill="#FFFBF3"/>
+<line x1="23.0" y1="564.7" x2="23.0" y2="719.6" stroke="#17433B" stroke-width="6"/>
+<text x="46.0" y="604.0" font-family="Fraunces" font-size="22" font-weight="600" fill="#221B18">Cultures and daily life</text>
+<text x="46.0" y="636.6" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">I like seeing how people live differently</text>
+<text x="46.0" y="663.8" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">around the world, from their routines</text>
+<text x="46.0" y="691.0" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">to their streets.</text>
+<rect x="20.0" y="735.6" width="350.0" height="127.7" rx="0.0" fill="#FFFBF3"/>
+<line x1="23.0" y1="735.6" x2="23.0" y2="863.3" stroke="#17433B" stroke-width="6"/>
+<text x="46.0" y="774.9" font-family="Fraunces" font-size="22" font-weight="600" fill="#221B18">New food</text>
+<text x="46.0" y="807.5" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">Trying food I have never had is part of</text>
+<text x="46.0" y="834.7" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">getting to know a place.</text>
+<rect x="20.0" y="879.3" width="350.0" height="154.9" rx="0.0" fill="#FFFBF3"/>
+<line x1="23.0" y1="879.3" x2="23.0" y2="1034.1" stroke="#17433B" stroke-width="6"/>
+<text x="46.0" y="918.5" font-family="Fraunces" font-size="22" font-weight="600" fill="#221B18">Cars and technology</text>
+<text x="46.0" y="951.2" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">I keep an eye out for the cars and tech</text>
+<text x="46.0" y="978.4" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">that are common abroad and rare at</text>
+<text x="46.0" y="1005.5" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">home.</text>
+<rect x="20.0" y="1050.1" width="350.0" height="154.9" rx="0.0" fill="#FFFBF3"/>
+<line x1="23.0" y1="1050.1" x2="23.0" y2="1205.0" stroke="#17433B" stroke-width="6"/>
+<text x="46.0" y="1089.4" font-family="Fraunces" font-size="22" font-weight="600" fill="#221B18">The flight itself</text>
+<text x="46.0" y="1122.0" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">I love airplanes and flying, so the trip</text>
+<text x="46.0" y="1149.2" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">starts before I land. Hence the name of</text>
+<text x="46.0" y="1176.4" font-family="Karla" font-size="17" font-weight="400" fill="#221B18">this site.</text>
+<text x="20.0" y="1294.2" font-family="Fraunces" font-size="28" font-weight="600" fill="#221B18">Some recent stops</text>
+<rect x="20.0" y="1317.2" width="350.0" height="332.5" rx="12.0" fill="#17433B"/>
+<line x1="40.0" y1="1404.0" x2="350.0" y2="1404.0" stroke="#FFFBF3" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="40.0" y="1355.8" font-family="Karla" font-size="17" font-weight="700" fill="#F2B441">March 2026</text>
+<text x="40.0" y="1383.0" font-family="Karla" font-size="17" font-weight="400" fill="#FFFBF3">Tromsø, Norway</text>
+<line x1="40.0" y1="1483.4" x2="350.0" y2="1483.4" stroke="#FFFBF3" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="40.0" y="1435.2" font-family="Karla" font-size="17" font-weight="700" fill="#F2B441">October 2025</text>
+<text x="40.0" y="1462.3" font-family="Karla" font-size="17" font-weight="400" fill="#FFFBF3">Chicago, Illinois</text>
+<line x1="40.0" y1="1562.8" x2="350.0" y2="1562.8" stroke="#FFFBF3" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="40.0" y="1514.5" font-family="Karla" font-size="17" font-weight="700" fill="#F2B441">March 2025</text>
+<text x="40.0" y="1541.7" font-family="Karla" font-size="17" font-weight="400" fill="#FFFBF3">Lisbon, Sintra and the Algarve, Portugal</text>
+<text x="40.0" y="1593.9" font-family="Karla" font-size="17" font-weight="700" fill="#F2B441">December 2024</text>
+<text x="40.0" y="1621.1" font-family="Karla" font-size="17" font-weight="400" fill="#FFFBF3">Edinburgh, Scotland</text>
+<g id="Visit the Norway page to norway.html">
+<rect x="20.0" y="1673.7" width="350.0" height="51.2" rx="6.0" fill="#A3131F"/>
+<rect x="21.0" y="1674.7" width="348.0" height="49.2" rx="6.0" fill="none" stroke="#A3131F" stroke-width="2"/>
+<text x="107.3" y="1704.3" font-family="Karla" font-size="17" font-weight="700" fill="#FFFBF3">Visit the Norway page</text>
+</g>
+<g id="Visit the London page to london.html">
+<rect x="20.0" y="1736.9" width="350.0" height="51.2" rx="6.0" fill="#ffffff" fill-opacity="0"/>
+<rect x="21.0" y="1737.9" width="348.0" height="49.2" rx="6.0" fill="none" stroke="#A3131F" stroke-width="2"/>
+<text x="107.6" y="1767.5" font-family="Karla" font-size="17" font-weight="700" fill="#A3131F">Visit the London page</text>
+</g>
+<rect x="0.0" y="1828.0" width="390.0" height="169.6" rx="0.0" fill="#17433B"/>
+<text x="123.3" y="1880.3" font-family="Fraunces" font-size="22" font-weight="700" fill="#FFFBF3">Window Seat</text>
+<text x="71.7" y="1913.8" font-family="Karla" font-size="17" font-weight="400" fill="#FFFBF3">Travel notes by Avi Patel. © 2026</text>
+<g id="Back to top to #main-content">
+<rect x="143.2" y="1926.4" width="103.7" height="43.2" rx="0.0" fill="#ffffff" fill-opacity="0"/>
+<text x="151.2" y="1953.0" font-family="Karla" font-size="17" font-weight="400" fill="#F2B441" text-decoration="underline">Back to top</text>
+</g>
+</svg>

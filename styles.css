@@ -1,0 +1,626 @@
+/* ==========================================================
+   Window Seat: mobile-first stylesheet
+   1. Fonts           5. Buttons          9. About page
+   2. Variables       6. Home hero       10. Footer
+   3. Base            7. Boarding passes 11. Tablet
+   4. Header and nav  8. Trip pages      12. Desktop
+   (photo galleries sit between sections 8 and 9)
+   ========================================================== */
+
+/* 1. Fonts (stored locally in /fonts) */
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Karla";
+  src: url("../fonts/karla-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Karla";
+  src: url("../fonts/karla-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* 2. Variables */
+:root {
+  --cherry: #a3131f;
+  --cherry-dark: #6e0c16;
+  --pine: #17433b;
+  --marigold: #f2b441;
+  --paper: #f7f1e5;
+  --card: #fffbf3;
+  --ink: #221b18;
+  --ink-soft: #5a4e47;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Karla", Arial, sans-serif;
+  --gutter: 1.25rem;
+  --max-width: 68rem;
+}
+
+/* 3. Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 2.75rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--cherry);
+}
+
+a:hover,
+a:focus {
+  color: var(--cherry-dark);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.lead {
+  font-size: 1.1875rem;
+  color: var(--ink-soft);
+}
+
+.skip-link {
+  position: absolute;
+  top: -5rem;
+  left: 0.5rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--card);
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* 4. Header and navigation */
+.site-header {
+  background: var(--cherry);
+  color: var(--card);
+}
+
+.site-header__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.875rem var(--gutter) 0.5rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand__mark {
+  border: 2px solid var(--card);
+  border-radius: 0.5rem;
+}
+
+.brand,
+.brand:hover,
+.brand:focus {
+  color: var(--card);
+}
+
+.site-nav {
+  width: 100%;
+}
+
+.site-nav__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.5rem;
+  border-bottom: 3px solid transparent;
+  color: var(--card);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  border-bottom-color: var(--card);
+  color: var(--card);
+}
+
+.site-nav a[aria-current="page"] {
+  border-bottom-color: var(--marigold);
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--marigold);
+}
+
+/* 5. Buttons */
+.button-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.625rem 1.5rem;
+  border: 2px solid var(--cherry);
+  border-radius: 0.375rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button--primary {
+  background: var(--cherry);
+  color: var(--card);
+}
+
+.button--primary:hover,
+.button--primary:focus {
+  border-color: var(--cherry-dark);
+  background: var(--cherry-dark);
+  color: var(--card);
+}
+
+.button--secondary {
+  background: transparent;
+  color: var(--cherry);
+}
+
+.button--secondary:hover,
+.button--secondary:focus {
+  background: var(--cherry);
+  color: var(--card);
+}
+
+/* Shared page spacing */
+.hero,
+.section,
+.trip-header,
+.trip-facts,
+.trip-layout {
+  max-width: var(--max-width);
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+.section {
+  padding-top: 1.5rem;
+  padding-bottom: 2.5rem;
+}
+
+/* Airplane window shape for large images */
+.window-frame {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: 0.625rem solid var(--card);
+  border-radius: 9rem;
+  outline: 2px solid var(--ink);
+}
+
+/* 6. Home hero */
+.hero {
+  display: grid;
+  gap: 2rem;
+  padding-top: 2rem;
+  padding-bottom: 1.5rem;
+}
+
+.hero .window-frame {
+  max-width: 20rem;
+  justify-self: center;
+}
+
+/* 7. Boarding pass cards */
+.pass-list {
+  display: grid;
+  gap: 1.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pass__body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 100%;
+  border: 2px solid var(--ink);
+  border-radius: 0.75rem;
+  background: var(--card);
+}
+
+.pass__image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.pass__details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.25rem;
+}
+
+.pass__facts {
+  margin: 0 0 1.25rem;
+}
+
+dt {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 0.5rem;
+}
+
+.pass__details .button {
+  margin-top: auto;
+}
+
+.pass__stub {
+  margin: 0;
+  padding: 0.5rem 1.25rem;
+  border-top: 3px dashed var(--paper);
+  background: var(--pine);
+  color: var(--marigold);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-align: center;
+}
+
+/* 8. Trip pages */
+.trip-header {
+  padding-top: 2rem;
+}
+
+.trip-header__code {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0 0.75rem;
+  border-radius: 0.25rem;
+  background: var(--pine);
+  color: var(--marigold);
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.trip-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.trip-facts div {
+  flex: 1 1 8rem;
+  padding-top: 0.5rem;
+  border-top: 2px dashed var(--ink);
+}
+
+.trip-facts dd {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.trip-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.trip-photo {
+  margin: 0;
+}
+
+.trip-photo figcaption {
+  margin-top: 0.75rem;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+.stop-list,
+.reason-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stop-list {
+  counter-reset: stop;
+}
+
+.stop,
+.reason {
+  padding: 1.25rem;
+  background: var(--card);
+}
+
+.stop {
+  counter-increment: stop;
+  border-top: 0.375rem solid var(--cherry);
+}
+
+.stop::before {
+  content: "Stop " counter(stop);
+  color: var(--cherry);
+  font-weight: 700;
+}
+
+.stop p,
+.reason p {
+  margin-bottom: 0;
+}
+
+/* Photo galleries */
+.gallery {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery__item {
+  margin: 0;
+  background: var(--card);
+}
+
+.gallery__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.gallery__item figcaption {
+  padding: 0.75rem 1rem;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+/* 9. About page */
+.reason {
+  border-left: 0.375rem solid var(--pine);
+}
+
+.flight-log {
+  margin: 1rem 0 0;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--pine);
+  color: var(--card);
+  list-style: none;
+}
+
+.flight-log li {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 0;
+  border-bottom: 1px dashed var(--card);
+}
+
+.flight-log li:last-child {
+  border-bottom: 0;
+}
+
+.flight-log time {
+  color: var(--marigold);
+  font-weight: 700;
+}
+
+/* 10. Footer */
+.site-footer {
+  background: var(--pine);
+  color: var(--card);
+  text-align: center;
+}
+
+.site-footer__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem var(--gutter);
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.site-footer__brand {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+.site-footer a {
+  display: inline-block;
+  padding: 0.5rem;
+}
+
+.site-footer a,
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--marigold);
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  text-decoration-thickness: 3px;
+}
+
+/* 11. Tablet: 40rem (640px) and wider */
+@media (min-width: 40rem) {
+  .button-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .pass-list,
+  .reason-list,
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .flight-log li {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .flight-log time {
+    flex: 0 0 10rem;
+  }
+}
+
+/* 12. Desktop: 60rem (960px) and wider */
+@media (min-width: 60rem) {
+  :root {
+    --gutter: 2rem;
+  }
+
+  h1 {
+    font-size: 4rem;
+  }
+
+  h2 {
+    font-size: 2.125rem;
+  }
+
+  .site-header__inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .site-nav {
+    width: auto;
+  }
+
+  .site-nav__list {
+    gap: 1.5rem;
+  }
+
+  .hero {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero .window-frame {
+    max-width: 22rem;
+  }
+
+  .trip-layout {
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  .stop-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery--wide {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery--wide li:first-child {
+    grid-column: span 2;
+  }
+
+  .gallery--wide li:first-child .gallery__image {
+    aspect-ratio: 8 / 3;
+  }
+}
